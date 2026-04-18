@@ -1,0 +1,21 @@
+{
+  "name": "Station ZIZ Management",
+  "short_name": "Station ZIZ",
+  "description": "Système de gestion professionnel pour stations-service ZIZ.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0e14",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
